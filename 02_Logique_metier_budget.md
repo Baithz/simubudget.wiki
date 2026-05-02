@@ -1,21 +1,15 @@
 # Logique métier du budget
 
-## Décomposition du budget
-
-Le budget est structuré en 3 niveaux :
+## Structure
 
 1. Revenus
 2. Charges fixes
 3. Dépenses variables (enveloppes)
 
-## Calcul du reste à vivre
+## Calcul
 
-reste = revenus - charges fixes
+reste_a_vivre = revenus - charges_fixes
 
-Ce montant constitue la base des enveloppes.
+## Règle
 
-## Objectif
-
-Garantir que :
-
-somme(enveloppes) ≤ reste à vivre
+somme(enveloppes) <= reste_a_vivre
