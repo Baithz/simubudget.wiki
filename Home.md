@@ -1,15 +1,6 @@
 # SimuBudget
 
-SimuBudget est un logiciel de pilotage financier personnel local.
-
-Contrairement aux applications classiques de suivi de dépenses, il repose sur une logique de simulation, d’anticipation et d’optimisation.
-
-## Objectifs
-
-- Comprendre ses flux financiers
-- Anticiper les mois futurs
-- Éviter les dérives budgétaires
-- Aider à la décision
+SimuBudget est un logiciel de pilotage financier personnel local basé sur la simulation, l’anticipation et l’optimisation.
 
 ## Navigation
 
@@ -26,3 +17,6 @@ Contrairement aux applications classiques de suivi de dépenses, il repose sur u
 - [[11_Systeme_update_et_release]]
 - [[12_Installation_et_developpement]]
 - [[13_Evolutions_prevues]]
+- [[14_Diagrammes_architecture]]
+- [[15_Stores_zustand_detail]]
+- [[16_Updater_securite]]
